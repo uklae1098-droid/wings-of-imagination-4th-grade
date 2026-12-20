@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>상상의 날개 · 국어 6단원 실시간 모둠 대항전</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="sky-clouds" aria-hidden="true">
+    <div class="cloud c1"></div>
+    <div class="cloud c2"></div>
+    <div class="cloud c3"></div>
+  </div>
+
+  <div id="app"></div>
+  <div id="modal-root"></div>
+  <div id="toast-root"></div>
+
+  <!-- Firebase Realtime Database SDK (Compat, 공식 CDN) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-database-compat.js"></script>
+
+  <script src="firebase-config.js"></script>
+  <script src="default-questions.js"></script>
+  <script src="qr.js"></script>
+  <script src="audio.js"></script>
+  <script src="firebase-backend.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
